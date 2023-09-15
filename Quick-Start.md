@@ -1,8 +1,3 @@
-Welcome to the fantastic-engine wiki!
-
-Quick Start
-
-Embed the following code anywhere you want on your page.
 
 
 ```
